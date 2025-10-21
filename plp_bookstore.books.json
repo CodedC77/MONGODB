@@ -1,0 +1,1707 @@
+[{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60e6"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60e7"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Import"
+  },
+  "-": "MongoDB",
+  "Script": "client"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60e8"
+  },
+  "//": "const",
+  "insert_books": {
+    "js": "{"
+  },
+  "-": "MongoClient",
+  "Script": "}",
+  "to": "=",
+  "populate": "require('mongodb');"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60e9"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ea"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Connection"
+  },
+  "-": "URI",
+  "Script": "(replace",
+  "to": "with",
+  "populate": "your",
+  "MongoDB": "MongoDB",
+  "with": "connection",
+  "sample": "string",
+  "book": "if",
+  "data": "using"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60eb"
+  },
+  "//": "const",
+  "insert_books": {
+    "js": "uri"
+  },
+  "-": "=",
+  "Script": "'mongodb://localhost:27017';"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ec"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ed"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Database"
+  },
+  "-": "and",
+  "Script": "collection",
+  "to": "names"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ee"
+  },
+  "//": "const",
+  "insert_books": {
+    "js": "dbName"
+  },
+  "-": "=",
+  "Script": "'plp_bookstore';"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ef"
+  },
+  "//": "const",
+  "insert_books": {
+    "js": "collectionName"
+  },
+  "-": "=",
+  "Script": "'books';"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f0"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f1"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Sample"
+  },
+  "-": "book",
+  "Script": "data"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f2"
+  },
+  "//": "const",
+  "insert_books": {
+    "js": "books"
+  },
+  "-": "=",
+  "Script": "["
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f3"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f4"
+  },
+  "to": "title:",
+  "populate": "'To",
+  "MongoDB": "Kill",
+  "with": "a",
+  "sample": "Mockingbird',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f5"
+  },
+  "to": "author:",
+  "populate": "'Harper",
+  "MongoDB": "Lee',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f6"
+  },
+  "to": "genre:",
+  "populate": "'Fiction',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f7"
+  },
+  "to": "published_year:",
+  "populate": "1960,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f8"
+  },
+  "to": "price:",
+  "populate": "12.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60f9"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60fa"
+  },
+  "to": "pages:",
+  "populate": "336,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60fb"
+  },
+  "to": "publisher:",
+  "populate": "'J.",
+  "MongoDB": "B.",
+  "with": "Lippincott",
+  "sample": "&",
+  "book": "Co.'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60fc"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60fd"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60fe"
+  },
+  "to": "title:",
+  "populate": "'1984',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b60ff"
+  },
+  "to": "author:",
+  "populate": "'George",
+  "MongoDB": "Orwell',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6100"
+  },
+  "to": "genre:",
+  "populate": "'Dystopian',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6101"
+  },
+  "to": "published_year:",
+  "populate": "1949,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6102"
+  },
+  "to": "price:",
+  "populate": "10.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6103"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6104"
+  },
+  "to": "pages:",
+  "populate": "328,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6105"
+  },
+  "to": "publisher:",
+  "populate": "'Secker",
+  "MongoDB": "&",
+  "with": "Warburg'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6106"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6107"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6108"
+  },
+  "to": "title:",
+  "populate": "'The",
+  "MongoDB": "Great",
+  "with": "Gatsby',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6109"
+  },
+  "to": "author:",
+  "populate": "'F.",
+  "MongoDB": "Scott",
+  "with": "Fitzgerald',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610a"
+  },
+  "to": "genre:",
+  "populate": "'Fiction',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610b"
+  },
+  "to": "published_year:",
+  "populate": "1925,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610c"
+  },
+  "to": "price:",
+  "populate": "9.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610d"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610e"
+  },
+  "to": "pages:",
+  "populate": "180,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b610f"
+  },
+  "to": "publisher:",
+  "populate": "'Charles",
+  "MongoDB": "Scribner\\'s",
+  "with": "Sons'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6110"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6111"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6112"
+  },
+  "to": "title:",
+  "populate": "'Brave",
+  "MongoDB": "New",
+  "with": "World',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6113"
+  },
+  "to": "author:",
+  "populate": "'Aldous",
+  "MongoDB": "Huxley',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6114"
+  },
+  "to": "genre:",
+  "populate": "'Dystopian',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6115"
+  },
+  "to": "published_year:",
+  "populate": "1932,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6116"
+  },
+  "to": "price:",
+  "populate": "11.50,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6117"
+  },
+  "to": "in_stock:",
+  "populate": "false,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6118"
+  },
+  "to": "pages:",
+  "populate": "311,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6119"
+  },
+  "to": "publisher:",
+  "populate": "'Chatto",
+  "MongoDB": "&",
+  "with": "Windus'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611a"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611b"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611c"
+  },
+  "to": "title:",
+  "populate": "'The",
+  "MongoDB": "Hobbit',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611d"
+  },
+  "to": "author:",
+  "populate": "'J.R.R.",
+  "MongoDB": "Tolkien',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611e"
+  },
+  "to": "genre:",
+  "populate": "'Fantasy',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b611f"
+  },
+  "to": "published_year:",
+  "populate": "1937,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6120"
+  },
+  "to": "price:",
+  "populate": "14.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6121"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6122"
+  },
+  "to": "pages:",
+  "populate": "310,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6123"
+  },
+  "to": "publisher:",
+  "populate": "'George",
+  "MongoDB": "Allen",
+  "with": "&",
+  "sample": "Unwin'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6124"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6125"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6126"
+  },
+  "to": "title:",
+  "populate": "'The",
+  "MongoDB": "Catcher",
+  "with": "in",
+  "sample": "the",
+  "book": "Rye',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6127"
+  },
+  "to": "author:",
+  "populate": "'J.D.",
+  "MongoDB": "Salinger',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6128"
+  },
+  "to": "genre:",
+  "populate": "'Fiction',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6129"
+  },
+  "to": "published_year:",
+  "populate": "1951,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612a"
+  },
+  "to": "price:",
+  "populate": "8.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612b"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612c"
+  },
+  "to": "pages:",
+  "populate": "224,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612d"
+  },
+  "to": "publisher:",
+  "populate": "'Little,",
+  "MongoDB": "Brown",
+  "with": "and",
+  "sample": "Company'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612e"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b612f"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6130"
+  },
+  "to": "title:",
+  "populate": "'Pride",
+  "MongoDB": "and",
+  "with": "Prejudice',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6131"
+  },
+  "to": "author:",
+  "populate": "'Jane",
+  "MongoDB": "Austen',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6132"
+  },
+  "to": "genre:",
+  "populate": "'Romance',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6133"
+  },
+  "to": "published_year:",
+  "populate": "1813,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6134"
+  },
+  "to": "price:",
+  "populate": "7.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6135"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6136"
+  },
+  "to": "pages:",
+  "populate": "432,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6137"
+  },
+  "to": "publisher:",
+  "populate": "'T.",
+  "MongoDB": "Egerton,",
+  "with": "Whitehall'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6138"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6139"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613a"
+  },
+  "to": "title:",
+  "populate": "'The",
+  "MongoDB": "Lord",
+  "with": "of",
+  "sample": "the",
+  "book": "Rings',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613b"
+  },
+  "to": "author:",
+  "populate": "'J.R.R.",
+  "MongoDB": "Tolkien',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613c"
+  },
+  "to": "genre:",
+  "populate": "'Fantasy',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613d"
+  },
+  "to": "published_year:",
+  "populate": "1954,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613e"
+  },
+  "to": "price:",
+  "populate": "19.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b613f"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6140"
+  },
+  "to": "pages:",
+  "populate": "1178,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6141"
+  },
+  "to": "publisher:",
+  "populate": "'Allen",
+  "MongoDB": "&",
+  "with": "Unwin'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6142"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6143"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6144"
+  },
+  "to": "title:",
+  "populate": "'Animal",
+  "MongoDB": "Farm',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6145"
+  },
+  "to": "author:",
+  "populate": "'George",
+  "MongoDB": "Orwell',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6146"
+  },
+  "to": "genre:",
+  "populate": "'Political",
+  "MongoDB": "Satire',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6147"
+  },
+  "to": "published_year:",
+  "populate": "1945,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6148"
+  },
+  "to": "price:",
+  "populate": "8.50,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6149"
+  },
+  "to": "in_stock:",
+  "populate": "false,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614a"
+  },
+  "to": "pages:",
+  "populate": "112,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614b"
+  },
+  "to": "publisher:",
+  "populate": "'Secker",
+  "MongoDB": "&",
+  "with": "Warburg'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614c"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614d"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614e"
+  },
+  "to": "title:",
+  "populate": "'The",
+  "MongoDB": "Alchemist',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b614f"
+  },
+  "to": "author:",
+  "populate": "'Paulo",
+  "MongoDB": "Coelho',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6150"
+  },
+  "to": "genre:",
+  "populate": "'Fiction',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6151"
+  },
+  "to": "published_year:",
+  "populate": "1988,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6152"
+  },
+  "to": "price:",
+  "populate": "10.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6153"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6154"
+  },
+  "to": "pages:",
+  "populate": "197,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6155"
+  },
+  "to": "publisher:",
+  "populate": "'HarperOne'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6156"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6157"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6158"
+  },
+  "to": "title:",
+  "populate": "'Moby",
+  "MongoDB": "Dick',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6159"
+  },
+  "to": "author:",
+  "populate": "'Herman",
+  "MongoDB": "Melville',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615a"
+  },
+  "to": "genre:",
+  "populate": "'Adventure',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615b"
+  },
+  "to": "published_year:",
+  "populate": "1851,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615c"
+  },
+  "to": "price:",
+  "populate": "12.50,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615d"
+  },
+  "to": "in_stock:",
+  "populate": "false,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615e"
+  },
+  "to": "pages:",
+  "populate": "635,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b615f"
+  },
+  "to": "publisher:",
+  "populate": "'Harper",
+  "MongoDB": "&",
+  "with": "Brothers'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6160"
+  },
+  "-": "},"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6161"
+  },
+  "-": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6162"
+  },
+  "to": "title:",
+  "populate": "'Wuthering",
+  "MongoDB": "Heights',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6163"
+  },
+  "to": "author:",
+  "populate": "'Emily",
+  "MongoDB": "Brontë',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6164"
+  },
+  "to": "genre:",
+  "populate": "'Gothic",
+  "MongoDB": "Fiction',"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6165"
+  },
+  "to": "published_year:",
+  "populate": "1847,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6166"
+  },
+  "to": "price:",
+  "populate": "9.99,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6167"
+  },
+  "to": "in_stock:",
+  "populate": "true,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6168"
+  },
+  "to": "pages:",
+  "populate": "342,"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6169"
+  },
+  "to": "publisher:",
+  "populate": "'Thomas",
+  "MongoDB": "Cautley",
+  "with": "Newby'"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616a"
+  },
+  "-": "}"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616b"
+  },
+  "//": "];"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616c"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616d"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Function"
+  },
+  "-": "to",
+  "Script": "insert",
+  "to": "books",
+  "populate": "into",
+  "MongoDB": "MongoDB"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616e"
+  },
+  "//": "async",
+  "insert_books": {
+    "js": "function"
+  },
+  "-": "insertBooks()",
+  "Script": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b616f"
+  },
+  "-": "const",
+  "Script": "client",
+  "to": "=",
+  "populate": "new",
+  "MongoDB": "MongoClient(uri);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6170"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6171"
+  },
+  "-": "try",
+  "Script": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6172"
+  },
+  "to": "//",
+  "populate": "Connect",
+  "MongoDB": "to",
+  "with": "the",
+  "sample": "MongoDB",
+  "book": "server"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6173"
+  },
+  "to": "await",
+  "populate": "client.connect();"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6174"
+  },
+  "to": "console.log('Connected",
+  "populate": "to",
+  "MongoDB": "MongoDB",
+  "with": "server');"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6175"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6176"
+  },
+  "to": "//",
+  "populate": "Get",
+  "MongoDB": "database",
+  "with": "and",
+  "sample": "collection"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6177"
+  },
+  "to": "const",
+  "populate": "db",
+  "MongoDB": "=",
+  "with": "client.db(dbName);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6178"
+  },
+  "to": "const",
+  "populate": "collection",
+  "MongoDB": "=",
+  "with": "db.collection(collectionName);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6179"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617a"
+  },
+  "to": "//",
+  "populate": "Check",
+  "MongoDB": "if",
+  "with": "collection",
+  "sample": "already",
+  "book": "has",
+  "data": "documents"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617b"
+  },
+  "to": "const",
+  "populate": "count",
+  "MongoDB": "=",
+  "with": "await",
+  "sample": "collection.countDocuments();"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617c"
+  },
+  "to": "if",
+  "populate": "(count",
+  "MongoDB": ">",
+  "with": "0)",
+  "sample": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617d"
+  },
+  "MongoDB": "console.log(`Collection",
+  "with": "already",
+  "sample": "contains",
+  "book": "${count}",
+  "data": "documents."
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617e"
+  },
+  "MongoDB": "await",
+  "with": "collection.drop();"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b617f"
+  },
+  "MongoDB": "console.log('Collection",
+  "with": "dropped",
+  "sample": "successfully');"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6180"
+  },
+  "to": "}"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6181"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6182"
+  },
+  "to": "//",
+  "populate": "Insert",
+  "MongoDB": "the",
+  "with": "books"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6183"
+  },
+  "to": "const",
+  "populate": "result",
+  "MongoDB": "=",
+  "with": "await",
+  "sample": "collection.insertMany(books);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6184"
+  },
+  "to": "console.log(`${result.insertedCount}",
+  "populate": "books",
+  "MongoDB": "were",
+  "with": "successfully",
+  "sample": "inserted",
+  "book": "into",
+  "data": "the"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6185"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6186"
+  },
+  "to": "//",
+  "populate": "Display",
+  "MongoDB": "the",
+  "with": "inserted",
+  "sample": "books"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6187"
+  },
+  "to": "console.log('\\nInserted",
+  "populate": "books:');"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6188"
+  },
+  "to": "const",
+  "populate": "insertedBooks",
+  "MongoDB": "=",
+  "with": "await",
+  "sample": "collection.find({}).toArray();"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6189"
+  },
+  "to": "insertedBooks.forEach((book,",
+  "populate": "index)",
+  "MongoDB": "=>",
+  "with": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618a"
+  },
+  "MongoDB": "console.log(`${index",
+  "with": "+",
+  "sample": "1}.",
+  "book": "${book.title}",
+  "data": "by"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618b"
+  },
+  "to": "});"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618c"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618d"
+  },
+  "-": "}",
+  "Script": "catch",
+  "to": "(err)",
+  "populate": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618e"
+  },
+  "to": "console.error('Error",
+  "populate": "occurred:',",
+  "MongoDB": "err);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b618f"
+  },
+  "-": "}",
+  "Script": "finally",
+  "to": "{"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6190"
+  },
+  "to": "//",
+  "populate": "Close",
+  "MongoDB": "the",
+  "with": "connection"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6191"
+  },
+  "to": "await",
+  "populate": "client.close();"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6192"
+  },
+  "to": "console.log('Connection",
+  "populate": "closed');"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6193"
+  },
+  "-": "}"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6194"
+  },
+  "//": "}"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6195"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6196"
+  },
+  "//": "//",
+  "insert_books": {
+    "js": "Run"
+  },
+  "-": "the",
+  "Script": "function"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6197"
+  },
+  "//": "insertBooks().catch(console.error);"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6198"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b6199"
+  },
+  "//": "/*"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619a"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": "Example",
+  "Script": "MongoDB",
+  "to": "queries",
+  "populate": "you",
+  "MongoDB": "can",
+  "with": "try",
+  "sample": "after",
+  "book": "running",
+  "data": "this"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619b"
+  },
+  "insert_books": {
+    "js": "*"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619c"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": 1,
+  "Script": "Find",
+  "to": "all",
+  "populate": "books:"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619d"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "populate": "db.books.find()"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619e"
+  },
+  "insert_books": {
+    "js": "*"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b619f"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": 2,
+  "Script": "Find",
+  "to": "books",
+  "populate": "by",
+  "MongoDB": "a",
+  "with": "specific",
+  "sample": "author:"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a0"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "populate": "db.books.find({",
+  "MongoDB": "author:",
+  "with": "George Orwell",
+  "sample": "})"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a1"
+  },
+  "insert_books": {
+    "js": "*"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a2"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": 3,
+  "Script": "Find",
+  "to": "books",
+  "populate": "published",
+  "MongoDB": "after",
+  "with": "1950:"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a3"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "populate": "db.books.find({",
+  "MongoDB": "published_year:",
+  "with": "{",
+  "sample": "$gt:",
+  "book": 1950,
+  "data": "}"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a4"
+  },
+  "insert_books": {
+    "js": "*"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a5"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": 4,
+  "Script": "Find",
+  "to": "books",
+  "populate": "in",
+  "MongoDB": "a",
+  "with": "specific",
+  "sample": "genre:"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a6"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "populate": "db.books.find({",
+  "MongoDB": "genre:",
+  "with": "Fiction",
+  "sample": "})"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a7"
+  },
+  "insert_books": {
+    "js": "*"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a8"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "-": 5,
+  "Script": "Find",
+  "to": "in-stock",
+  "populate": "books:"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61a9"
+  },
+  "insert_books": {
+    "js": "*"
+  },
+  "populate": "db.books.find({",
+  "MongoDB": "in_stock:",
+  "with": true,
+  "sample": "})"
+},
+{
+  "_id": {
+    "$oid": "68e2301a9580bc96389b61aa"
+  },
+  "insert_books": {
+    "js": "*/"
+  }
+},
+{
+  "_id": {
+    "$oid": "68e3b1f5560c61f4cc6aaace"
+  },
+  "Title": "The Great Gatsby",
+  "Author": "F. Scott Fitzgerald",
+  "Genre": "Classic",
+  "Published_year": "1925",
+  "Price": "$19.99",
+  "Pages": "180",
+  "Publisher": "charles",
+  "Instock": "Yes"
+},
+{
+  "_id": {
+    "$oid": "68e3c095165aa0fc7f39f074"
+  },
+  "Title": "To Kill a Mockingbird",
+  "Author": "Harper Lee",
+  "genre": "Classic, Fiction",
+  "Published_year": "1960",
+  "Price": "12.99",
+  "Pages": "281",
+  "Publisher": "J.b. Lippincott & Co",
+  "In_stock": "True"
+},
+{
+  "_id": {
+    "$oid": "68e3d354165aa0fc7f39f076"
+  },
+  "Title": "The Alchemist",
+  "Author": "Paulo Coelho",
+  "Genre": "Fiction,Philosophy",
+  "published_year": "2016",
+  "Price": "$10.78",
+  "Pages": "200",
+  "Publisher": "HarperTorch",
+  "In_Stock": "True"
+},
+{
+  "_id": {
+    "$oid": "68e3ea37165aa0fc7f39f077"
+  },
+  "Title": "The Hunger Game",
+  "Author": "Suzanne Collins",
+  "Genre": "Dystopian",
+  "Published_year": "2012",
+  "Price": "1",
+  "Pages": "",
+  "Publisher": "",
+  "In_stock": ""
+},
+{
+  "_id": {
+    "$oid": "68e4fad37c6d082e0831af8f"
+  },
+  "Title": "The legend",
+  "Author": "Philip",
+  "Genre": "Classic",
+  "PublishedYear": "2018",
+  "Price": "$18",
+  "Pages": "150",
+  "Publisher": "Ever Press",
+  "Instock": "False"
+},
+{
+  "_id": {
+    "$oid": "68e4fc9f7c6d082e0831af90"
+  },
+  "Title": "The Lord of Rings",
+  "Author": "J.R.R. Tolkien",
+  "Genre": "Adventure",
+  "PublishedYear": "2012",
+  "Price": "$12.55",
+  "Pages": "166",
+  "publisher": "Geoge Moore",
+  "Instock": "True"
+},
+{
+  "_id": {
+    "$oid": "68e4fdef7c6d082e0831af91"
+  },
+  "Title": "The Little Prince",
+  "Author": "Antoine de saint-exupery",
+  "Genre": "Fiction,Children's Literature",
+  "PublishedYear": "2015",
+  "Price": "$10",
+  "Pages": "98",
+  "Publisher": "reynal & Hitchcock",
+  "Instock": "True"
+},
+{
+  "_id": {
+    "$oid": "68e4ff127c6d082e0831af92"
+  },
+  "Title": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "Genre": "Classic,Gothic Horror",
+  "Published_Year": "2020",
+  "Price": "$12",
+  "Pages": "125",
+  "Publisher": "Lippincott's Montly Magazine",
+  "In_Stock": "True"
+},
+{
+  "_id": {
+    "$oid": "68e500c67c6d082e0831af93"
+  },
+  "Title": "The Catcher in the Rye",
+  "Author": "J.D. Salinger",
+  "Genre": "Classic, Young Adult",
+  "Published_Year": "2015",
+  "Price": "$14.88",
+  "Pages": "224",
+  "Publisher": "Little, Brown and Company",
+  "In_stock": "False"
+},
+{
+  "_id": {
+    "$oid": "68e502167c6d082e0831af94"
+  },
+  "Title": "Hary Potter and the Philosopher's Stone",
+  "Autor": "J.K. Rowling",
+  "Genre": "Fantasy,Young Adult",
+  "Published_Year": "2024",
+  "Price": "$18.98",
+  "Pages": "350",
+  "Publisher": "Bloomsbury Publishing",
+  "In_Stock": "True"
+}]

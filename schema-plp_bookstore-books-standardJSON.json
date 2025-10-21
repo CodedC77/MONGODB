@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "_id"
+  ],
+  "properties": {
+    "_id": {
+      "$ref": "#/$defs/ObjectId"
+    },
+    "-": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "$ref": "#/$defs/Double"
+        }
+      ]
+    },
+    "//": {
+      "type": "string"
+    },
+    "Author": {
+      "type": "string"
+    },
+    "author": {
+      "type": "string"
+    },
+    "Autor": {
+      "type": "string"
+    },
+    "book": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "data": {
+      "type": "string"
+    },
+    "Genre": {
+      "type": "string"
+    },
+    "genre": {
+      "type": "string"
+    },
+    "In_Stock": {
+      "type": "string"
+    },
+    "In_stock": {
+      "type": "string"
+    },
+    "insert_books": {
+      "type": "object",
+      "required": [
+        "js"
+      ],
+      "properties": {
+        "js": {
+          "type": "string"
+        }
+      }
+    },
+    "Instock": {
+      "type": "string"
+    },
+    "MongoDB": {
+      "type": "string"
+    },
+    "Pages": {
+      "type": "string"
+    },
+    "populate": {
+      "type": "string"
+    },
+    "Price": {
+      "type": "string"
+    },
+    "Published_Year": {
+      "type": "string"
+    },
+    "Published_year": {
+      "type": "string"
+    },
+    "published_year": {
+      "type": "string"
+    },
+    "PublishedYear": {
+      "type": "string"
+    },
+    "Publisher": {
+      "type": "string"
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "sample": {
+      "type": "string"
+    },
+    "Script": {
+      "type": "string"
+    },
+    "Title": {
+      "type": "string"
+    },
+    "to": {
+      "type": "string"
+    },
+    "with": {
+      "type": [
+        "string",
+        "boolean"
+      ]
+    }
+  },
+  "$defs": {
+    "ObjectId": {
+      "type": "object",
+      "properties": {
+        "$oid": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{24}$"
+        }
+      },
+      "required": [
+        "$oid"
+      ],
+      "additionalProperties": false
+    },
+    "Double": {
+      "oneOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "$numberDouble": {
+              "enum": [
+                "Infinity",
+                "-Infinity",
+                "NaN"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
